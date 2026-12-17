@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.xlsx
+*.pyc
+cleaned_full_dataset.csv
+valid_sales_dataset.csv
+analysis_ready_dataset.csv
+
+# Temporary notebook
+Untitled.ipynb
+
+# Generated reports in project root
+/*.csv
+/*.txt
+/*.png
+
+# Intermediate exports
+/Portfolio_Export/*.csv
+/Portfolio_Export/*.txt
+/Portfolio_Export/*.png
+
+# Customer-level report
+Portfolio_Export/Final_Reports/customer_rfm_report.csv
